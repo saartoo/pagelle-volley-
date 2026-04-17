@@ -1,0 +1,27 @@
+{
+  "name": "Pagelle Volley",
+  "short_name": "Pagelle",
+  "description": "Tracker statistiche e pagelle per partite di pallavolo",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#09090B",
+  "theme_color": "#09090B",
+  "orientation": "portrait-primary",
+  "lang": "it",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect width='192' height='192' fill='%2309090B'/%3E%3Ccircle cx='96' cy='96' r='60' stroke='%23FBBF24' stroke-width='6' fill='none'/%3E%3Cpath d='M96 36C96 36 72 62 72 96s24 60 24 60' stroke='%23FBBF24' stroke-width='5' fill='none'/%3E%3Cline x1='36' y1='96' x2='156' y2='96' stroke='%23FBBF24' stroke-width='5'/%3E%3Cpath d='M46 58C62 68 80 68 96 68s42-16 50-12' stroke='%23FBBF24' stroke-width='5' fill='none'/%3E%3C/svg%3E",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' fill='%2309090B'/%3E%3Ccircle cx='256' cy='256' r='160' stroke='%23FBBF24' stroke-width='14' fill='none'/%3E%3Cpath d='M256 96C256 96 192 166 192 256s64 160 64 160' stroke='%23FBBF24' stroke-width='14' fill='none'/%3E%3Cline x1='96' y1='256' x2='416' y2='256' stroke='%23FBBF24' stroke-width='14'/%3E%3Cpath d='M122 154C166 180 214 180 256 180s112-42 134-32' stroke='%23FBBF24' stroke-width='14' fill='none'/%3E%3C/svg%3E",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["sports", "utilities"],
+  "screenshots": []
+}
